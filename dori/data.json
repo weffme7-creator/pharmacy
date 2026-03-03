@@ -1,0 +1,130 @@
+[
+    {
+        "category": "Pain Relief",
+        "description": "Effective pain relief and fever reducer. Suitable for diverse types of pain.",
+        "id": 1,
+        "image": "https://images.unsplash.com/photo-1584308666744-24d5e4b2d5cb?auto=format&fit=crop&q=80&w=300",
+        "name": "Paracetamol 500mg",
+        "price": 2.5
+    },
+    {
+        "category": "Antibiotics",
+        "description": "Antibiotic used to treat a number of bacterial infections. Prescription only.",
+        "id": 2,
+        "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=300",
+        "name": "Amoxicillin 250mg",
+        "price": 5.0
+    },
+    {
+        "category": "Pain Relief",
+        "description": "Nonsteroidal anti-inflammatory drug (NSAID). Use to relieve inflammation.",
+        "id": 3,
+        "image": "https://images.unsplash.com/photo-1550572017-edbaca3b3136?auto=format&fit=crop&q=80&w=300",
+        "name": "Ibuprofen 400mg",
+        "price": 3.75
+    },
+    {
+        "category": "Vitamins",
+        "description": "Immune system support and antioxidant in high dosage.",
+        "id": 4,
+        "image": "https://plus.unsplash.com/premium_photo-1675841457805-49ceefc81412?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+        "name": "Vitamin C 1000mg",
+        "price": 8.0
+    },
+    {
+        "category": "Cold & Flu",
+        "description": "Relieves dry cough and soothes throat. Honey flavored.",
+        "id": 5,
+        "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&q=80&w=300",
+        "name": "Cough Syrup 150ml",
+        "price": 4.5
+    },
+    {
+        "category": "Allergy",
+        "description": "Non-drowsy 24-hour relief from indoor and outdoor allergies.",
+        "id": 6,
+        "image": "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=300",
+        "name": "Allergy Relief (Loratadine)",
+        "price": 6.2
+    },
+    {
+        "category": "Digestive Health",
+        "description": "Reduces stomach acid. Treats heartburn and GERD.",
+        "id": 7,
+        "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=300",
+        "name": "Omeprazole 20mg",
+        "price": 7.5
+    },
+    {
+        "category": "Allergy",
+        "description": "Antihistamine for allergy symptoms like sneezing and runny nose.",
+        "id": 8,
+        "image": "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=300",
+        "name": "Cetirizine 10mg",
+        "price": 5.5
+    },
+    {
+        "category": "Heart Health",
+        "description": "Low dose aspirin for cardiovascular health.",
+        "id": 9,
+        "image": "https://images.unsplash.com/photo-1584308666744-24d5e4b2d5cb?auto=format&fit=crop&q=80&w=300",
+        "name": "Aspirin 81mg",
+        "price": 4.25
+    },
+    {
+        "category": "Vitamins",
+        "description": "Daily essential vitamins and minerals for overall health.",
+        "id": 10,
+        "image": "https://plus.unsplash.com/premium_photo-1675841457805-49ceefc81412?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3",
+        "name": "Multi-Vitamin Complex",
+        "price": 12.0
+    },
+    {
+        "category": "Sleep Aid",
+        "description": "Promotes natural sleep cycles and helps treat insomnia.",
+        "id": 11,
+        "image": "https://images.unsplash.com/photo-1550572017-edbaca3b3136?auto=format&fit=crop&q=80&w=300",
+        "name": "Melatonin 5mg",
+        "price": 6.5
+    },
+    {
+        "category": "Diabetes",
+        "description": "Helps control high blood sugar in patients with type 2 diabetes.",
+        "id": 12,
+        "image": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?auto=format&fit=crop&q=80&w=300",
+        "name": "Metformin 500mg",
+        "price": 9.0
+    },
+    {
+        "category": "Heart Health",
+        "description": "Used to lower cholesterol levels in the blood.",
+        "id": 13,
+        "image": "https://images.unsplash.com/photo-1584308666744-24d5e4b2d5cb?auto=format&fit=crop&q=80&w=300",
+        "name": "Atorvastatin 20mg",
+        "price": 15.0
+    },
+    {
+        "category": "Asthma",
+        "description": "Quick-relief medication for asthma and heavy breathing.",
+        "id": 14,
+        "image": "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=300",
+        "name": "Salbutamol Inhaler",
+        "price": 11.2
+    },
+    {
+        "category": "Skin Care",
+        "description": "Relieves itching and inflammation due to minor skin conditions.",
+        "id": 15,
+        "image": "https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=300",
+        "name": "Hydrocortisone Cream 1%",
+        "price": 3.8
+    },
+    {
+        "category": "Digestive Health",
+        "description": "Used to control and treat symptoms of acute diarrhea.",
+        "id": 16,
+        "image": "https://images.unsplash.com/photo-1550572017-edbaca3b3136?auto=format&fit=crop&q=80&w=300",
+        "name": "Loperamide 2mg",
+        "price": 4.9
+    }
+]

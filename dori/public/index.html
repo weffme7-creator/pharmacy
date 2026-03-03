@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apteka Premium - Pharmacy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="glass-header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fa-solid fa-notes-medical"></i>
+                <span>Apteka Premium</span>
+            </div>
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search medicines...">
+            </div>
+            <button class="add-medicine-btn" id="openAddModalBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add Medicine
+            </button>
+            <div class="cart-icon" id="cartBtn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-badge" id="cartBadge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="banner">
+            <h1>Your health, our priority</h1>
+            <p>Genuine medicines delivered with premium care.</p>
+        </div>
+
+        <section class="medicines-section">
+            <h2>Featured Medications</h2>
+            <div class="medicines-grid" id="medicinesGrid">
+                <!-- Medicines will be rendered here by JS -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be rendered here -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalPrice">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout Securely</button>
+        </div>
+    </div>
+
+    <!-- Edit Modal -->
+    <div class="edit-modal" id="editModal">
+        <div class="modal-header">
+            <h3>Edit Medication</h3>
+            <button class="close-btn" id="closeEditModalBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <input type="hidden" id="editMedId">
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" id="editMedName" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>Category</label>
+                <input type="text" id="editMedCategory" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>Description</label>
+                <textarea id="editMedDesc" class="form-input" rows="3"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Price ($)</label>
+                <input type="number" id="editMedPrice" class="form-input" step="0.01">
+            </div>
+            <div class="form-group">
+                <label>Image URL</label>
+                <input type="text" id="editMedImage" class="form-input">
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="save-btn" id="saveEditBtn">Save Changes</button>
+        </div>
+    </div>
+
+    <!-- Add Modal -->
+    <div class="edit-modal" id="addModal">
+        <div class="modal-header">
+            <h3>Add New Medication</h3>
+            <button class="close-btn" id="closeAddModalBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" id="addMedName" class="form-input" placeholder="e.g. Paracetamol">
+            </div>
+            <div class="form-group">
+                <label>Category</label>
+                <input type="text" id="addMedCategory" class="form-input" placeholder="e.g. Pain Relief">
+            </div>
+            <div class="form-group">
+                <label>Description</label>
+                <textarea id="addMedDesc" class="form-input" rows="3"
+                    placeholder="Description of the medicine"></textarea>
+            </div>
+            <div class="form-group">
+                <label>Price ($)</label>
+                <input type="number" id="addMedPrice" class="form-input" step="0.01" placeholder="4.99">
+            </div>
+            <div class="form-group">
+                <label>Image URL</label>
+                <input type="text" id="addMedImage" class="form-input" placeholder="https://...">
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="save-btn" id="saveAddBtn">Add Medication</button>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div class="image-modal" id="imageModal">
+        <button class="close-btn image-close-btn" id="closeImageModalBtn"><i class="fa-solid fa-xmark"></i></button>
+        <img src="" id="fullImage" alt="Full View">
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
